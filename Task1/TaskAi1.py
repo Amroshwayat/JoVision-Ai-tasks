@@ -2,7 +2,7 @@ from PIL import Image
 import pytesseract
 import sys
 
-# ضع مسار Tesseract هنا إذا لم يكن معرف في PATH
+
 pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
 
 def extract_text(image_path):
